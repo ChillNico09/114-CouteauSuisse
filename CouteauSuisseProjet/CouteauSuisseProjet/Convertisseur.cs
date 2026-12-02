@@ -64,25 +64,37 @@ namespace CouteauSuisseProjet
         /// </summary>
         public static void UserChoiceHandler()
         {
+            string receivedValueString = "";
+            int receivedValueInt = 0;
             switch (UserOptionChoice)
             {
                 case 1:
                     numberToEnter_ = "décimal";
                     GetUserChoice(false);
-                    ConvertDecimalToBinary(UserOptionChoice);
+                    receivedValueString = ConvertDecimalToBinary(UserOptionChoice);
+                    receivedValueInt = Int32.Parse(receivedValueString);
+                    Console.WriteLine(receivedValueInt);
                     break;
                 case 2:
+                    
                     numberToEnter_ = "binaire (ignore tout chiffre pas égal à 1 ou 0)";
                     GetUserChoice(false);
-                    ConvertBinaryToDecimal(UserOptionChoice);
+                    receivedValueInt = ConvertBinaryToDecimal(UserOptionChoice);
+                    Console.WriteLine(receivedValueInt);
                     break;
                 case 3:
                     numberToEnter_ = "binaire";
-                    ConvertBinaryToOctal();
+                    GetUserChoice(false);
+                    receivedValueString = ConvertBinaryToOctal(UserOptionChoice);
+                    receivedValueInt = Int32.Parse(receivedValueString);
+                    Console.WriteLine(receivedValueInt);
                     break;
                 case 4:
                     numberToEnter_ = "octale";
-                    ConvertOctalToBinary();
+                    GetUserChoice(false);
+                    receivedValueString = ConvertOctalToBinary(UserOptionChoice);
+                    //receivedValueInt = Int32.Parse(receivedValueString);
+                    Console.WriteLine(receivedValueString);
                     break;
                 default:
                     Console.Clear();
@@ -95,7 +107,7 @@ namespace CouteauSuisseProjet
         /// Convertir une valeur décimal en binaire
         /// </summary>
         /// <param name="userDecimalValue">La valeur entrez par l'utilisateur</param>
-        public static void ConvertDecimalToBinary(double userDecimalValue)
+        public static string ConvertDecimalToBinary(double userDecimalValue)
         {
             string binaryValue = "";
             double lastValue = 0;
@@ -109,13 +121,14 @@ namespace CouteauSuisseProjet
                 binaryValue += reste;
             }
             string reversedBinaryValue = new string(binaryValue.Reverse().ToArray()); 
-            Console.WriteLine(reversedBinaryValue);
+            return reversedBinaryValue;
         }
 
         /// <summary>
         /// Convertir une valeur binaire en décimal
         /// </summary>
-        public static void ConvertBinaryToDecimal(int userBinaryValue)
+        /// <param name="userBinaryValue">La valeur binaire entrer par l'utilisateur</param>
+        public static int ConvertBinaryToDecimal(int userBinaryValue)
         {
             int exposantValue = 0;
             string binaryValue = new string(userBinaryValue.ToString().Reverse().ToArray());
@@ -138,7 +151,7 @@ namespace CouteauSuisseProjet
                         break;
                 }
             }
-            Console.WriteLine(decimalValue);
+            return decimalValue;
         }
         /// <summary>
         /// Va calculez et additioner
@@ -159,17 +172,40 @@ namespace CouteauSuisseProjet
         /// <summary>
         /// Convertir une valeur binaire en octal
         /// </summary>
-        public static void ConvertBinaryToOctal()
+        public static string ConvertBinaryToOctal(int userBinaryValue)
         {
+            int userDecimalValue = ConvertBinaryToDecimal(userBinaryValue);
+            string octalValue = "";
+            while (userDecimalValue > 0)
+            {
+                octalValue += userDecimalValue % 8;
+                userDecimalValue = (userDecimalValue - (userDecimalValue % 8)) / 8;
+            }
 
+            string reversedOctalValue = new string(octalValue.Reverse().ToArray());
+            return reversedOctalValue;
         }
 
         /// <summary>
         /// Convertir une valeur octal en binaire
         /// </summary>
-        public static void ConvertOctalToBinary()
+        public static string ConvertOctalToBinary(int userOctalValue)
         {
+            string cool = ConvertDecimalToBinary(userOctalValue);
 
+            /*
+            int octalValue = userOctalValue;
+            string BinaryValue = "";
+            while (octalValue > 1)
+            {
+                octalValue += octalValue % 2;
+                octalValue = (octalValue - (octalValue % 2)) / 2;
+            }
+
+            string reversedOctalValue = new string(BinaryValue.Reverse().ToArray());
+            return reversedOctalValue;
+            */
+            return "non";
         }
 
     }
