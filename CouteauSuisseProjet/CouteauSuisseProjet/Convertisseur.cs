@@ -35,6 +35,8 @@ namespace CouteauSuisseProjet
             "2. Binaire > Décimal\n" +
             "3. Binaire > Octal\n" +
             "4. Octal > Binaire\n" +
+            "5. Octal > Decimal\n" +
+            "6. Decimal > Octal\n" +
             "Veuillez entrer votre choix : ");
             cursorLeft_ = Console.CursorLeft;
             cursorTop_ = Console.CursorTop;
@@ -48,7 +50,7 @@ namespace CouteauSuisseProjet
         {
             if (isChoosingBase)
             {
-                UserOptionChoice = Helper.GetUserChoice(1, 4, cursorLeft_, cursorTop_);
+                UserOptionChoice = Helper.GetUserChoice(1, 6, cursorLeft_, cursorTop_);
             }
             else
             {
@@ -91,6 +93,20 @@ namespace CouteauSuisseProjet
                     numberToEnter_ = "octale";
                     GetUserChoice(false);
                     receivedValueString = ConvertOctalToBinary(UserOptionChoice);
+                    //receivedValueInt = Int32.Parse(receivedValueString);
+                    Console.WriteLine(receivedValueString);
+                    break;
+                case 5:
+                    numberToEnter_ = "octale";
+                    GetUserChoice(false);
+                    receivedValueString = ConvertOctalToDecimal(UserOptionChoice);
+                    //receivedValueInt = Int32.Parse(receivedValueString);
+                    Console.WriteLine(receivedValueString);
+                    break;
+                case 6:
+                    numberToEnter_ = "décimal";
+                    GetUserChoice(false);
+                    receivedValueString = ConvertDecimalToOctal(UserOptionChoice);
                     //receivedValueInt = Int32.Parse(receivedValueString);
                     Console.WriteLine(receivedValueString);
                     break;
@@ -218,5 +234,27 @@ namespace CouteauSuisseProjet
             return binaryValue.TrimStart('0');
         }
 
+        /// <summary>
+        /// Convertir une valeur octal en decimal
+        /// </summary>
+        /// <param name="userOctalValue">La valeur entrer par l'utilisateur.</param>
+        /// <returns></returns>
+        public static string ConvertOctalToDecimal(int userOctalValue)
+        {
+            string octal = userOctalValue.ToString();
+            int decimalValue = Convert.ToInt32(octal, 8);
+            return decimalValue.ToString();
+        }
+
+        /// <summary>
+        /// Convertir une valeur decimal en octal
+        /// </summary>
+        /// <param name="userDecimalValue">La valeur entrer par l'utilisateur.</param>
+        /// <returns></returns>
+        public static string ConvertDecimalToOctal(int userDecimalValue)
+        {
+            string octal = Convert.ToString(userDecimalValue, 8);
+            return octal;
+        }
     }
 }
