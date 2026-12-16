@@ -39,7 +39,7 @@ namespace CouteauSuisseProjet
             }
             else
             {
-                Console.Write("\n\n\nEntrez votre texte : ");
+                Console.Write("Seulement les lettres de a à z (sans accent) et les chiffres entre 0 et 9 son prit en compte\n\n\nEntrez votre texte : ");
                 string userText = Console.ReadLine();
 
                 userText = userText.Normalize(NormalizationForm.FormD);

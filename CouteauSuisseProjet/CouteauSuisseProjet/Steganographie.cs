@@ -85,11 +85,11 @@ namespace CouteauSuisseProjet
             invisibleText = Console.ReadLine();
             invisibleText = Morse.ConvertLetterToMorse(true, invisibleText);
 
-            string text = visisbleText + invisibleText;
+            string text = $"{visisbleText} {invisibleText}";
 
             using (StreamWriter outputFile = new StreamWriter(Path.Combine(path_, "stegano.txt")))
             {
-                outputFile.WriteLine(invisibleText);
+                outputFile.Write(text);
             }
         }
 
@@ -107,13 +107,13 @@ namespace CouteauSuisseProjet
             {
                 text = reader.ReadToEnd();
             }
-            char[] charToSplit = { '\u200D', '\u2060' };
-            string[] words = text.Split('\u200D');
+            char[] charToSplit = { '\u200D', ' ' };
+            string[] words = text.Split(charToSplit);
             text = "";
             
-            foreach (string word in words)
+            foreach (string steganoLetter in words)
             {
-                string cool = Transform(word);
+                string cool = Transform(steganoLetter);
                 text += cool;
             }
             Console.WriteLine($"Text : {text}");
