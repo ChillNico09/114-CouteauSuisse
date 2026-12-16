@@ -24,137 +24,159 @@ namespace CouteauSuisseProjet
         /// S'il y a des accents, il les remets en lettre normale.
         /// Si c'est des caractères non supporté, il ignore.
         /// </summary>
-        public static void ConvertLetterToMorse()
+        public static string ConvertLetterToMorse(bool isStegano, string steganoText)
         {
-            Console.Write("\n\n\nEntrez votre texte : ");
-            string userText = Console.ReadLine();
-
-            userText = userText.Normalize(NormalizationForm.FormD);
-            var normalizedText = userText.Where(c => CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark).ToArray();
-            string upperCaseText = new string(normalizedText).Normalize(NormalizationForm.FormC).ToUpper();
+            string upperCaseText = "";
             string morseText = "";
+            if (isStegano)
+            {
+                string userText = steganoText;
+
+                userText = userText.Normalize(NormalizationForm.FormD);
+                var normalizedText = userText.Where(c => CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark).ToArray();
+                upperCaseText = new string(normalizedText).Normalize(NormalizationForm.FormC).ToUpper();
+                morseText = "";
+            }
+            else
+            {
+                Console.Write("\n\n\nEntrez votre texte : ");
+                string userText = Console.ReadLine();
+
+                userText = userText.Normalize(NormalizationForm.FormD);
+                var normalizedText = userText.Where(c => CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark).ToArray();
+                upperCaseText = new string(normalizedText).Normalize(NormalizationForm.FormC).ToUpper();
+                morseText = "";
+            }
 
             foreach (var letter in upperCaseText)
             {
                 switch (letter)
                 {
                     case 'A':
-                        morseText += ".-";
+                        morseText += isStegano ? "\u200B\u200C\u200D" : ".-";
                         break;
                     case 'B':
-                        morseText += "-...";
+                        morseText += isStegano ? "\u200C\u200B\u200B\u200B\u200D" : "-...";
                         break;
                     case 'C':
-                        morseText += "-.-.";
+                        morseText += isStegano ? "\u200C\u200B\u200C\u200B\u200D" : "-.-.";
                         break;
                     case 'D':
-                        morseText += "-..";
+                        morseText += isStegano ? "\u200C\u200B\u200B\u200D" : "-..";
                         break;
                     case 'E':
-                        morseText += ".";
+                        morseText += isStegano ? "\u200B\u200D" : ".";
                         break;
                     case 'F':
-                        morseText += "..-.";
+                        morseText += isStegano ? "\u200B\u200B\u200C\u200B\u200D" : "..-.";
                         break;
                     case 'G':
-                        morseText += "--.";
+                        morseText += isStegano ? "\u200C\u200C\u200B\u200D" : "--.";
                         break;
                     case 'H':
-                        morseText += "....";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200B\u200D" : "....";
                         break;
                     case 'I':
-                        morseText += "..";
+                        morseText += isStegano ? "\u200B\u200B\u200D" : "..";
                         break;
                     case 'J':
-                        morseText += ".---";
+                        morseText += isStegano ? "\u200B\u200C\u200C\u200C\u200D" : ".---";
                         break;
                     case 'K':
-                        morseText += "-.-";
+                        morseText += isStegano ? "\u200C\u200B\u200C\u200D" : "-.-";
                         break;
                     case 'L':
-                        morseText += ".-..";
+                        morseText += isStegano ? "\u200B\u200C\u200B\u200B\u200D" : ".-..";
                         break;
                     case 'M':
-                        morseText += "--";
+                        morseText += isStegano ? "\u200C\u200C\u200D" : "--";
                         break;
                     case 'N':
-                        morseText += "-.";
+                        morseText += isStegano ? "\u200C\u200B\u200D" : "-.";
                         break;
                     case 'O':
-                        morseText += "---";
+                        morseText += isStegano ? "\u200C\u200C\u200C\u200D" : "---";
                         break;
                     case 'P':
-                        morseText += ".--.";
+                        morseText += isStegano ? "\u200B\u200C\u200C\u200B\u200D" : ".--.";
                         break;
                     case 'Q':
-                        morseText += "--.-";
+                        morseText += isStegano ? "\u200C\u200C\u200B\u200C\u200D" : "--.-";
                         break;
                     case 'R':
-                        morseText += ".-.";
+                        morseText += isStegano ? "\u200B\u200C\u200B\u200D" : ".-.";
                         break;
                     case 'S':
-                        morseText += "...";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200D" : "...";
                         break;
                     case 'T':
-                        morseText += "-";
+                        morseText += isStegano ? "\u200C\u200D" : "-";
                         break;
                     case 'U':
-                        morseText += "..-";
+                        morseText += isStegano ? "\u200B\u200B\u200C\u200D" : "..-";
                         break;
                     case 'V':
-                        morseText += "...-";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200C\u200D" : "...-";
                         break;
                     case 'W':
-                        morseText += ".--";
+                        morseText += isStegano ? "\u200B\u200C\u200C\u200D" : ".--";
                         break;
                     case 'X':
-                        morseText += "-..-";
+                        morseText += isStegano ? "\u200C\u200B\u200B\u200C\u200D" : "-..-";
                         break;
                     case 'Y':
-                        morseText += "-.--";
+                        morseText += isStegano ? "\u200C\u200B\u200C\u200C\u200D" : "-.--";
                         break;
                     case 'Z':
-                        morseText += "--..";
+                        morseText += isStegano ? "\u200C\u200C\u200B\u200B\u200D" : "--..";
                         break;
                     case '0':
-                        morseText += "-----";
+                        morseText += isStegano ? "\u200C\u200C\u200C\u200C\u200C\u200D" : "-----";
                         break;
                     case '1':
-                        morseText += ".----";
+                        morseText += isStegano ? "\u200B\u200C\u200C\u200C\u200C\u200D" : ".----";
                         break;
                     case '2':
-                        morseText += "..---";
+                        morseText += isStegano ? "\u200B\u200B\u200C\u200C\u200C\u200D" : "..---";
                         break;
                     case '3':
-                        morseText += "...--";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200C\u200C\u200D" : "...--";
                         break;
                     case '4':
-                        morseText += "....-";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200B\u200C\u200D" : "....-";
                         break;
                     case '5':
-                        morseText += ".....";
+                        morseText += isStegano ? "\u200B\u200B\u200B\u200B\u200B\u200D" : ".....";
                         break;
                     case '6':
-                        morseText += "-....";
+                        morseText += isStegano ? "\u200C\u200B\u200B\u200B\u200B\u200D" : "-....";
                         break;
                     case '7':
-                        morseText += "--...";
+                        morseText += isStegano ? "\u200C\u200C\u200B\u200B\u200B\u200D" : "--...";
                         break;
                     case '8':
-                        morseText += "---..";
+                        morseText += isStegano ? "\u200C\u200C\u200C\u200B\u200B\u200D" : "---..";
                         break;
                     case '9':
-                        morseText += "----.";
+                        morseText += isStegano ? "\u200C\u200C\u200C\u200C\u200B\u200D" : "----.";
                         break;
                     case ' ':
-                        morseText += "/";
+                        morseText += isStegano ? "\u2060\u200D" : "/";
                         break;
                     default:
                         break;
                 }
-                morseText += " ";
+                morseText += isStegano ? "" : " ";
             }
-            Console.WriteLine($"Résultat de la conversion en code morse :\n{morseText}");
+            if (isStegano)
+            {
+
+            }
+            else
+            {
+                Console.WriteLine($"Résultat de la conversion en code morse :\n{morseText}");
+            }
+            return morseText;
         }
     }
 }

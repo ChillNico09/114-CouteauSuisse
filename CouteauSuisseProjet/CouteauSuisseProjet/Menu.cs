@@ -30,7 +30,7 @@ namespace CouteauSuisseProjet
             Console.Write("=== Couteau Suisse – Utilitaires ===\n" +
                 "1. Convertir du texte en code Morse\n" +
                 "2. Convertir des nombres entre différentes bases (Décimal <> Binaire <> Octal)\n" +
-                "3. (à venir)\n" +
+                "3. Steganographie\n" +
                 "4. Quitter\n" +
                 "Veuillez entrer votre choix (numéro entre 1 et 4) : ");
             cursorLeft_ = Console.CursorLeft;
@@ -50,7 +50,7 @@ namespace CouteauSuisseProjet
             switch (UserOptionChoice)
             {
                 case 1:
-                    Morse.ConvertLetterToMorse();
+                    Morse.ConvertLetterToMorse(false, "");
                     break;
                 case 2:
                     Convertisseur.DisplayOptions();
@@ -60,8 +60,9 @@ namespace CouteauSuisseProjet
                     
                     break;
                 case 3:
-                    Console.Clear();
-                    InvalidInput = true;
+                    Steganographie.DisplayOptions();
+                    Steganographie.GetUserChoice();
+                    Steganographie.UserChoiceHandler();
                     break;
                 case 4:
                     ContinuePlaying = false;
