@@ -1,0 +1,38 @@
+fonction Encode()
+{
+	PrendreTextePorteurUtilisateur();
+
+	PrendreTexteCacherUtilisateur();
+	Morse.ConvertLetterToMorse(true, "texteStegano");
+
+	SteamWriterTexteCompletUtilisateur{}; //Créer un fichier txt avec le texte de l'utilisateur dedans
+}
+
+
+
+fonction Decode()
+{
+	DemanderUtilisateurNomFichier();
+	SteamWriterFichier
+	{
+		PourChacun(){
+			texteFinal += Transform(steganoLetter);
+		}
+	}
+	EcrireResultat(texteFinal);
+}
+	
+
+fonction Transform(string word)
+{
+	switch(word){
+	{
+    		cas "steganoLettreA":
+        		letter += "A";
+        		stopper;
+    		cas "steganoLettreB":
+        		letter += "B";
+        		stopper;
+		etc...
+	}
+}

@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\steganographie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\couteausuisseprojet\\morse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\morse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\couteausuisseprojet\\convertisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\convertisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,11 +23,7 @@
       "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\couteausuisseprojet\\morse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\morse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|d:\\etml-2eme\\i114\\114-couteausuisse\\couteausuisseprojet\\couteausuisseprojet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\couteausuisseprojet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B1C784E4-5D10-49EF-8AD2-18D7BD1F43D0}|CouteauSuisseProjet\\CouteauSuisseProjet.csproj|solutionrelative:couteausuisseprojet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -38,13 +38,13 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Morse.cs",
               "DocumentMoniker": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Morse.cs",
               "RelativeDocumentMoniker": "CouteauSuisseProjet\\Morse.cs",
               "ToolTip": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Morse.cs",
               "RelativeToolTip": "CouteauSuisseProjet\\Morse.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAB7AAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwCkAAAB7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-11T12:47:13.416Z",
               "IsPinned": true,
@@ -60,21 +60,19 @@
               "RelativeToolTip": "CouteauSuisseProjet\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T13:19:02.757Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T13:19:02.757Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Convertisseur.cs",
               "DocumentMoniker": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Convertisseur.cs",
               "RelativeDocumentMoniker": "CouteauSuisseProjet\\Convertisseur.cs",
               "ToolTip": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Convertisseur.cs",
               "RelativeToolTip": "CouteauSuisseProjet\\Convertisseur.cs",
-              "ViewState": "AgIAAIQAAAAAAAAAAAAmwA4AAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwA4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T12:57:05.274Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T12:57:05.274Z"
             },
             {
               "$type": "Document",
@@ -84,14 +82,14 @@
               "RelativeDocumentMoniker": "CouteauSuisseProjet\\Steganographie.cs",
               "ToolTip": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Steganographie.cs",
               "RelativeToolTip": "CouteauSuisseProjet\\Steganographie.cs",
-              "ViewState": "AgIAANwAAAAAAAAAAAAYwHMAAAA3AAAAAAAAAA==",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAuwIgAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T12:55:10.238Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Menu.cs",
               "DocumentMoniker": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Menu.cs",
               "RelativeDocumentMoniker": "CouteauSuisseProjet\\Menu.cs",
@@ -99,12 +97,11 @@
               "RelativeToolTip": "CouteauSuisseProjet\\Menu.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T12:55:47.25Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T12:55:47.25Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Helper.cs",
               "DocumentMoniker": "D:\\ETML-2eme\\I114\\114-CouteauSuisse\\CouteauSuisseProjet\\CouteauSuisseProjet\\Helper.cs",
               "RelativeDocumentMoniker": "CouteauSuisseProjet\\Helper.cs",
@@ -112,8 +109,7 @@
               "RelativeToolTip": "CouteauSuisseProjet\\Helper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T14:10:15.592Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T14:10:15.592Z"
             }
           ]
         }
